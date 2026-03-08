@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Arquitetura de Computadores</title>
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+
+  <h1>Arquitetura de Computadores</h1>
+  <p>Matéria do 1° semestre de Engenharia de Software.</p>
+
+  <h2>O que é?</h2>
+  <p>Arquitetura de computadores estuda como o computador funciona por dentro, desde o processador até a memória.</p>
+
+  <h2>Componentes principais</h2>
+  <ul>
+    <li>CPU - processa as instruções</li>
+    <li>RAM - memória temporária</li>
+    <li>HD/SSD - armazenamento</li>
+    <li>Placa mãe - conecta tudo</li>
+  </ul>
+
+  <h2>A CPU</h2>
+  <p>A CPU tem a ULA (faz os cálculos), a Unidade de Controle e os registradores. Ela executa instruções em ciclos: busca, decodifica e executa.</p>
+
+  <h2>Memória</h2>
+  <p>Existe uma hierarquia de memória. Os registradores são os mais rápidos mas guardam pouco. A RAM é maior mas mais lenta. O HD é o maior e o mais lento.</p>
+
+  <table border="1">
+    <tr>
+      <th>Tipo</th>
+      <th>Velocidade</th>
+      <th>Tamanho</th>
+    </tr>
+    <tr>
+      <td>Registradores</td>
+      <td>Muito rápido</td>
+      <td>Bytes</td>
+    </tr>
+    <tr>
+      <td>Cache</td>
+      <td>Rápido</td>
+      <td>MB</td>
+    </tr>
+    <tr>
+      <td>RAM</td>
+      <td>Médio</td>
+      <td>GB</td>
+    </tr>
+    <tr>
+      <td>HD/SSD</td>
+      <td>Lento</td>
+      <td>TB</td>
+    </tr>
+  </table>
+
+  <h2>Pipeline</h2>
+  <p>Pipeline é quando o processador executa várias instruções ao mesmo tempo em etapas diferentes, tipo uma linha de montagem.</p>
+
+  <hr />
+
+  <h2>Formulário de Avaliação</h2>
+
+  <form>
+    <p>1. Você achou o conteúdo claro?</p>
+    <input type="radio" name="q1" value="sim" /> Sim<br />
+    <input type="radio" name="q1" value="nao" /> Não<br /><br />
+
+    <p>2. O que achou do material?</p>
+    <input type="radio" name="q2" value="otimo" /> Ótimo<br />
+    <input type="radio" name="q2" value="bom" /> Bom<br />
+    <input type="radio" name="q2" value="ruim" /> Ruim<br /><br />
+
+    <p>3. Comentários:</p>
+    <textarea rows="3" cols="40"></textarea><br /><br />
+
+    <input type="submit" value="Enviar" />
+  </form>
+
+</body>
+</html>
